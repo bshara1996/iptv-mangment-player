@@ -1,0 +1,73 @@
+.profile-container {
+  max-width: 42rem;
+  margin: 0 auto;
+  background-color: var(--color-gray-800);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.profile-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.profile-info {
+  margin-bottom: 2rem;
+}
+
+.profile-info-item {
+  margin-bottom: 0.5rem;
+}
+
+.profile-subtitle {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.profile-input {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  background-color: var(--color-gray-700);
+  color: white;
+  border: none;
+  outline: none;
+}
+
+.profile-submit-btn {
+  background-color: var(--color-blue-600);
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.profile-submit-btn:hover {
+  background-color: var(--color-blue-500);
+}
+
+.profile-message {
+  margin-top: 1rem;
+  text-align: center;
+}

@@ -1,0 +1,103 @@
+.vod-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.vod-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.vod-filters {
+  margin-bottom: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.vod-search-input {
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  background-color: var(--color-gray-800);
+  color: white;
+  border: 1px solid var(--color-gray-700);
+  outline: none;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+
+@media (min-width: 768px) {
+  .vod-search-input {
+    width: 16rem;
+  }
+}
+
+.vod-search-input:focus {
+  border-color: var(--color-blue-500);
+}
+
+.vod-clear-btn {
+  padding: 0.5rem 1rem;
+  background-color: var(--color-red-600);
+  color: white;
+  border-radius: 0.25rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.vod-clear-btn:hover {
+  background-color: var(--color-red-700);
+}
+
+.vod-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .vod-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .vod-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.vod-card {
+  background-color: var(--color-gray-800);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.vod-card:hover {
+  box-shadow: 0 0 0 2px var(--color-blue-500);
+}
+
+.vod-thumbnail {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.vod-info {
+  padding: 1rem;
+}
+
+.vod-card-title {
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.vod-description {
+  color: var(--color-gray-400);
+  font-size: 0.875rem;
+}

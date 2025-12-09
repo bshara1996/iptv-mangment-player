@@ -1,0 +1,56 @@
+.watch-error {
+  padding: 2rem;
+  text-align: center;
+  color: var(--color-red-500);
+}
+
+.watch-loading {
+  padding: 2rem;
+  text-align: center;
+}
+
+.watch-container {
+  height: calc(100vh - 64px);
+  display: flex;
+  flex-direction: column;
+}
+
+.watch-player-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.watch-player-container {
+  width: 100%;
+  max-width: 80rem;
+}
+
+.watch-info {
+  padding: 1.5rem;
+  background-color: var(--color-secondary);
+}
+
+.watch-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.watch-category {
+  color: var(--color-gray-400);
+}
+
+.watch-back-btn {
+  margin-top: 1rem;
+  color: var(--color-accent);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.watch-back-btn:hover {
+  text-decoration: underline;
+}
